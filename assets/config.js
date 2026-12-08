@@ -1,0 +1,82 @@
+/* ============================================================
+   bUild site — EVERYTHING you may want to change lives here.
+   Edit, save, reload. No build step.
+
+   status : "live"  -> price + "Get it on Gumroad" button
+            "soon"  -> "Coming soon" + button to your Gumroad page
+   price  : number (shown as €24.99). was: optional crossed-out price.
+   url    : Gumroad link for the button.
+   images : one path per slot. Leave "" to show the built-in
+            animated demo (hero) or hide the slot (others).
+   ============================================================ */
+window.BUILD = {
+  currency: "€",
+  discord: "https://discord.gg/c6aPjYPDd",
+  gumroad: "https://buildyt.gumroad.com",
+
+  products: {
+    clone: {
+      status: "live",
+      price: 24.99,
+      was: null,
+      url: "https://buildyt.gumroad.com/l/clonebuild",
+      images: {
+        hero: "",                                   // "" = live demo (press C M W Q)
+        showcase: "assets/img/clone-1.webp",        // big picture under the hero
+        gallery: [                                  // up to 6, "" entries are skipped
+          "assets/img/clone-3.webp",
+          "assets/img/clone-2.webp",
+          "assets/img/clone-creature.webp",
+        ],
+        how: [                                      // the 3 steps: one piece / Shift D / creature
+          "assets/img/how-1.webp",
+          "assets/img/how-2.webp",
+          "assets/img/how-3.webp",
+        ],
+      },
+    },
+
+    blend: {
+      status: "soon",
+      price: 19.99,
+      was: null,
+      url: "https://buildyt.gumroad.com",
+      images: { hero: "" },                         // "" = live demo
+    },
+
+    bake: {
+      status: "soon",
+      price: 19.99,
+      was: null,
+      url: "https://buildyt.gumroad.com",
+      images: {
+        // before / after slider: high sculpt left, baked low right
+        high: "assets/img/bake-dragon-high.webp",
+        low:  "assets/img/bake-dragon-low.webp",
+        pairs: [                                    // extra pairs (thumb buttons)
+          ["assets/img/bake-abyss-high.webp", "assets/img/bake-abyss-low.webp"],
+          ["assets/img/bake-titan-high.webp", "assets/img/bake-titan-low.webp"],
+        ],
+      },
+    },
+
+    time: {
+      status: "soon",
+      price: 19.99,
+      was: null,
+      url: "https://buildyt.gumroad.com",
+      images: { hero: "" },                         // "" = live demo
+    },
+
+    chain: {
+      status: "soon",
+      price: 14.99,
+      was: null,
+      url: "https://buildyt.gumroad.com",
+      images: {
+        hero: "",                                   // "" = live demo
+        showcase: "assets/img/chain-serpent.webp",
+      },
+    },
+  },
+};

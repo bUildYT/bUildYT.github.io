@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>bUild — add-ons for Blender</title>
+<meta name="description" content="clone bUild, blend bUild, bake bUild, time bUild, chain bUild. Add-ons for Blender that keep the keys you know and make them smarter.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="bUild — add-ons for Blender">
+<meta property="og:description" content="clone bUild is here. Shift D, now it clones arrays.">
+<meta property="og:image" content="https://buildyt.github.io/assets/img/og.jpg">
+<meta property="og:url" content="https://buildyt.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<a class="skip" href="#clone">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="nav__brand" href="#top" aria-label="bUild home">
+      <img src="assets/img/symbol.png" alt="" width="28" height="28">
+      <span>bUild</span>
+    </a>
+    <nav class="nav__links" aria-label="Add-ons">
+      <a href="#clone" data-nav="clone">clone<span class="nav__new">New</span></a>
+      <a href="#blend" data-nav="blend">blend</a>
+      <a href="#bake" data-nav="bake">bake</a>
+      <a href="#time" data-nav="time">time</a>
+      <a href="#chain" data-nav="chain">chain</a>
+    </nav>
+    <a class="nav__discord" data-link="discord" href="https://discord.gg/c6aPjYPDd" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M19.6 5.2A17 17 0 0 0 15.4 4l-.5 1a15.6 15.6 0 0 0-5.8 0L8.6 4a17 17 0 0 0-4.2 1.3C1.7 9.3 1 13.2 1.3 17a17.2 17.2 0 0 0 5.2 2.6l1.1-1.8c-.6-.2-1.2-.5-1.7-.8l.4-.3a12.2 12.2 0 0 0 11.4 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.8a17.2 17.2 0 0 0 5.2-2.6c.4-4.4-.7-8.3-3.1-11.8ZM8.5 14.7c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1Zm7 0c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1Z"/></svg>
+      <span>Discord</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============================== CLONE ============================== -->
+<section class="product product--hero" id="clone" data-product="clone">
+  <div class="hero">
+    <div class="hero__copy">
+      <p class="eyebrow reveal"><span class="pill">New</span> Add-on for Blender</p>
+      <h1 class="mark reveal" aria-label="clone bUild"><span class="mark__word">clone</span><span class="mark__build">bUild</span></h1>
+      <p class="hero__line reveal">Shift&nbsp;D. <em>Now it clones arrays.</em></p>
+      <div class="buy reveal" data-buy="clone"></div>
+    </div>
+    <figure class="stage stage--clone reveal" data-slot="clone.hero">
+      <canvas class="demo" data-demo="clone" aria-label="Live demo: copies along a curve. Move, scroll, press C, M, W or Q."></canvas>
+      <figcaption class="stage__hint">
+        <span>Move. Click + scroll. Press</span>
+        <button class="kbd kbd--toggle" data-key="c" aria-pressed="false">C</button>
+        <button class="kbd kbd--toggle" data-key="m" aria-pressed="false">M</button>
+        <button class="kbd kbd--toggle" data-key="w" aria-pressed="false">W</button>
+        <button class="kbd kbd--toggle" data-key="q" aria-pressed="false">Q</button>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="statement reveal">
+    <p class="statement__big">Normal Blender.<br><span class="dim">Smarter duplicate.</span></p>
+    <p class="statement__small">The Shift&nbsp;D you already know. Scroll the wheel and one copy becomes a row.</p>
+  </div>
+
+  <div class="how" data-slot="clone.how">
+    <figure class="reveal"><img alt="One piece" loading="lazy" decoding="async"><figcaption><span>01</span>One piece.</figcaption></figure>
+    <figure class="reveal"><img alt="One Shift D: a bent row of copies" loading="lazy" decoding="async"><figcaption><span>02</span>One Shift&nbsp;D.</figcaption></figure>
+    <figure class="reveal"><img alt="A creature built from the rows" loading="lazy" decoding="async"><figcaption><span>03</span>A creature.</figcaption></figure>
+  </div>
+
+  <figure class="showcase reveal" data-slot="clone.showcase">
+    <img alt="Creature built from cloned pieces in Blender" loading="lazy" decoding="async">
+    <figcaption>Made with clone bUild.</figcaption>
+  </figure>
+
+  <div class="gallery" data-slot="clone.gallery"></div>
+
+  <div class="block">
+    <h2 class="block__title reveal">Every key <span class="serif">does one thing.</span></h2>
+    <ul class="grid grid--keys">
+      <li class="card card--wide reveal"><div class="viz" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i></div><div class="keys"><kbd>Shift</kbd><kbd>D</kbd></div><h3>One copy. Like Blender.</h3><p>Then the wheel makes it a row.</p></li>
+      <li class="card reveal"><div class="keys"><kbd class="kbd--wheel" aria-label="Mouse wheel"><i></i></kbd><kbd>6</kbd></div><h3>How many</h3><p>Scroll, or type it. 6 is 6.</p></li>
+      <li class="card reveal"><div class="keys"><kbd>C</kbd></div><h3>Circle</h3><p>All copies around.</p></li>
+      <li class="card reveal"><div class="keys"><kbd>M</kbd></div><h3>Mirror</h3><p>The whole row, other side of X.</p></li>
+      <li class="card reveal"><div class="keys"><kbd>V</kbd></div><h3>Middle point</h3><p>Bend the row with G R S.</p></li>
+      <li class="card reveal"><div class="keys"><kbd>W</kbd></div><h3>Twist</h3><p>Every copy turns along the row.</p></li>
+      <li class="card reveal"><div class="keys"><kbd>Q</kbd></div><h3>Alternate</h3><p>Every second copy turned. Chain links.</p></li>
+      <li class="card reveal"><div class="keys"><kbd>Shift</kbd><kbd>R</kbd></div><h3>Own turn</h3><p>Each copy rotates on its own origin.</p></li>
+      <li class="card reveal"><div class="keys"><kbd>T</kbd></div><h3>On the surface</h3><p>Every copy finds its ground.</p></li>
+      <li class="card card--wide reveal"><div class="viz viz--ab" aria-hidden="true"><b></b><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><b></b></div><div class="keys"><kbd>Ctrl</kbd><kbd>D</kbd></div><h3>From A to B</h3><p>Click A. Click B. Scroll how many.</p></li>
+    </ul>
+  </div>
+
+  <div class="block">
+    <h2 class="block__title reveal">And a few <span class="serif">buttons.</span></h2>
+    <ul class="grid grid--plain">
+      <li class="row reveal"><h3>Draw with Object</h3><p>Pick any object and draw with it. Radial and mirror while you draw.</p></li>
+      <li class="row reveal"><h3>Mirror Copy</h3><p>Two real objects, each with its own origin. No modifier.</p></li>
+      <li class="row reveal"><h3>Mirror Everything</h3><p>Everything visible, mirrored across X, in one click.</p></li>
+      <li class="row reveal"><h3>Make Real</h3><p>Applies modifiers safely, copy by copy.</p></li>
+      <li class="row reveal"><h3>Stops before it crashes</h3><p>Too many copies for your mesh? It holds the most it can take. Scroll back down.</p></li>
+      <li class="row reveal"><h3>Undo just works</h3><p>Object Mode and Sculpt Mode. Ctrl&nbsp;Z, every time.</p></li>
+    </ul>
+  </div>
+
+  <blockquote class="quote reveal">
+    <p>“It’s so crazy what I can bUild with it — fast.”</p><cite>— the maker, on day one</cite>
+  </blockquote>
+
+  <div class="pricecard reveal" data-price="clone">
+    <div class="pricecard__name"><img src="assets/img/symbol.png" alt="" width="44" height="44"><span>clone bUild</span></div>
+    <div class="pricecard__price" data-price-value></div>
+    <p class="pricecard__note">One payment. Yours to keep.</p>
+    <div class="buy buy--center" data-buy="clone"></div>
+  </div>
+</section>
+
+<!-- ============================== FAMILY ============================== -->
+<section class="family" aria-label="More bUild add-ons">
+  <p class="eyebrow reveal">The bUild family</p>
+  <h2 class="family__title reveal">One way of working.<br><span class="dim">Five tools.</span></h2>
+  <div class="family__row">
+    <a class="ftile reveal" href="#blend"><span class="ftile__w">blend</span><span class="ftile__b">bUild</span><span class="ftile__t">Bend any part.</span></a>
+    <a class="ftile reveal" href="#bake"><span class="ftile__w">bake</span><span class="ftile__b">bUild</span><span class="ftile__t">One click. Same look.</span></a>
+    <a class="ftile reveal" href="#time"><span class="ftile__w">time</span><span class="ftile__b">bUild</span><span class="ftile__t">Every step, kept.</span></a>
+    <a class="ftile reveal" href="#chain"><span class="ftile__w">chain</span><span class="ftile__b">bUild</span><span class="ftile__t">Pieces that swim.</span></a>
+  </div>
+</section>
+
+<!-- ============================== BLEND ============================== -->
+<section class="product" id="blend" data-product="blend">
+  <div class="hero hero--split">
+    <div class="hero__copy">
+      <p class="eyebrow reveal"><span class="pill pill--ghost" data-status="blend"></span> Sculpt Mode</p>
+      <h2 class="mark reveal" aria-label="blend bUild"><span class="mark__word">blend</span><span class="mark__build">bUild</span></h2>
+      <p class="hero__line reveal">Click A. Click B. <em>The part bends.</em></p>
+      <div class="buy reveal" data-buy="blend"></div>
+    </div>
+    <figure class="stage reveal" data-slot="blend.hero">
+      <canvas class="demo" data-demo="blend" aria-label="Live demo: a part bends from A to the tip. Move the pointer."></canvas>
+      <figcaption class="stage__hint"><span>Move to bend</span></figcaption>
+    </figure>
+  </div>
+  <div class="block">
+    <ul class="grid grid--keys">
+      <li class="card card--wide reveal"><div class="keys"><kbd>E</kbd></div><h3>Blend mode</h3><p>Click A, click B. Bend and stretch a whole part.</p></li>
+      <li class="card reveal"><div class="keys"><kbd>V</kbd></div><h3>Tip, middle, root</h3><p>G R S on whichever you pick.</p></li>
+      <li class="card reveal"><div class="keys"><kbd>Shift</kbd><kbd>X</kbd></div><h3>Lasso add</h3><p>Draw a shape, it joins the sculpt.</p></li>
+      <li class="card reveal"><div class="keys"><kbd>X</kbd></div><h3>Lasso cut</h3><p>Draw it, it’s gone.</p></li>
+      <li class="card reveal"><div class="keys"><kbd>Alt</kbd><kbd>G</kbd><kbd>R</kbd><kbd>S</kbd></div><h3>Move, turn, scale</h3><p>Right in Sculpt Mode.</p></li>
+      <li class="card reveal"><div class="keys"><kbd>Shift</kbd><kbd>&lt;</kbd><kbd>Alt</kbd><kbd>&lt;</kbd></div><h3>Mask</h3><p>Invert. Clear.</p></li>
+      <li class="card reveal"><div class="keys"><kbd>Y</kbd><kbd>U</kbd></div><h3>Mirror, symmetrize</h3><p>One key each.</p></li>
+      <li class="card card--wide card--stat reveal"><p class="stat">12<small>ms</small></p><h3>Per move on a million points.</h3><p>Own undo. Every bend is one Ctrl&nbsp;Z.</p></li>
+    </ul>
+  </div>
+  <div class="pricecard pricecard--small reveal" data-price="blend">
+    <div class="pricecard__name"><span>blend bUild</span></div>
+    <div class="pricecard__price" data-price-value></div>
+    <div class="buy buy--center" data-buy="blend"></div>
+  </div>
+</section>
+
+<!-- ============================== BAKE ============================== -->
+<section class="product" id="bake" data-product="bake">
+  <div class="hero hero--center">
+    <div class="hero__copy">
+      <p class="eyebrow reveal"><span class="pill pill--ghost" data-status="bake"></span> High to low</p>
+      <h2 class="mark reveal" aria-label="bake bUild"><span class="mark__word">bake</span><span class="mark__build">bUild</span></h2>
+      <p class="hero__line reveal">Sculpt dense. One click. <em>A low that looks the same.</em></p>
+      <div class="buy buy--center reveal" data-buy="bake"></div>
+    </div>
+  </div>
+  <figure class="compare reveal" data-slot="bake.compare">
+    <div class="compare__frame">
+      <img class="compare__img compare__img--low" alt="Baked low version" decoding="async" loading="lazy">
+      <div class="compare__top"><img class="compare__img compare__img--high" alt="High resolution sculpt" decoding="async" loading="lazy"></div>
+      <div class="compare__bar" aria-hidden="true"><span></span></div>
+      <span class="compare__tag compare__tag--l">High sculpt</span>
+      <span class="compare__tag compare__tag--r">Baked low</span>
+      <input class="compare__range" type="range" min="0" max="100" value="50" aria-label="Compare high sculpt and baked low">
+    </div>
+    <div class="compare__thumbs"></div>
+  </figure>
+  <div class="block">
+    <ul class="grid grid--plain">
+      <li class="row reveal"><h3>One button</h3><p>A clean low copy and all its maps. Your sculpt stays untouched.</p></li>
+      <li class="row reveal"><h3>Your shader, baked</h3><p>Emission, subsurface, AO-driven mixes. Node by node, so it looks identical.</p></li>
+      <li class="row reveal"><h3>Never overwrites</h3><p>low, low v2, low v3. Compare them side by side.</p></li>
+      <li class="row reveal"><h3>Multires friendly</h3><p>Sculpt and paint on the levels, bake when you’re done.</p></li>
+      <li class="row reveal"><div class="keys keys--inline"><kbd>Tab</kbd></div><h3>Edit Mode again</h3><p>One toggle, if you want it.</p></li>
+    </ul>
+  </div>
+  <div class="pricecard pricecard--small reveal" data-price="bake">
+    <div class="pricecard__name"><span>bake bUild</span></div>
+    <div class="pricecard__price" data-price-value></div>
+    <div class="buy buy--center" data-buy="bake"></div>
+  </div>
+</section>
+
+<!-- ============================== TIME ============================== -->
+<section class="product" id="time" data-product="time">
+  <div class="hero hero--split hero--flip">
+    <div class="hero__copy">
+      <p class="eyebrow reveal"><span class="pill pill--ghost" data-status="time"></span> 3D timelapse</p>
+      <h2 class="mark reveal" aria-label="time bUild"><span class="mark__word">time</span><span class="mark__build">bUild</span></h2>
+      <p class="hero__line reveal">Every step remembered. <em>Bring any of them back.</em></p>
+      <div class="buy reveal" data-buy="time"></div>
+    </div>
+    <figure class="stage reveal" data-slot="time.hero">
+      <canvas class="demo" data-demo="time" aria-label="Live demo: a sculpt grows step by step. Drag the timeline."></canvas>
+      <figcaption class="stage__hint stage__hint--scrub">
+        <span class="scrub__label">Step <b data-step>1</b></span>
+        <input class="scrub" type="range" min="0" max="1000" value="0" aria-label="Scrub through build steps">
+      </figcaption>
+    </figure>
+  </div>
+  <div class="block">
+    <ul class="grid grid--plain">
+      <li class="row reveal"><h3>Nothing to press</h3><p>It remembers quietly, from the moment Blender opens. Every stroke, every clone.</p></li>
+      <li class="row reveal"><h3>Show bUild timeline</h3><p>Your whole build as a 3D flipbook. Film it with your own camera and light.</p></li>
+      <li class="row reveal"><h3>Auto camera</h3><p>Always has the whole build in sight. Zooms out slowly before every big change. Never a jump.</p></li>
+      <li class="row reveal"><h3>Bring back step N</h3><p>Liked how it looked an hour ago? Pull that version into the present.</p></li>
+      <li class="row reveal"><h3>Smooth playback</h3><p>Baked when you press Show. Big steps play longer, strokes are drawn as they happened.</p></li>
+      <li class="row reveal"><h3>Cleans up after itself</h3><p>Old histories go after 30 days unused. You choose the folder.</p></li>
+    </ul>
+  </div>
+  <div class="pricecard pricecard--small reveal" data-price="time">
+    <div class="pricecard__name"><span>time bUild</span></div>
+    <div class="pricecard__price" data-price-value></div>
+    <div class="buy buy--center" data-buy="time"></div>
+  </div>
+</section>
+
+<!-- ============================== CHAIN ============================== -->
+<section class="product" id="chain" data-product="chain">
+  <div class="hero hero--split">
+    <div class="hero__copy">
+      <p class="eyebrow reveal"><span class="pill pill--ghost" data-status="chain"></span> <span class="pill pill--early">Early</span></p>
+      <h2 class="mark reveal" aria-label="chain bUild"><span class="mark__word">chain</span><span class="mark__build">bUild</span></h2>
+      <p class="hero__line reveal">Pieces that follow. <em>Bodies that swim.</em></p>
+      <div class="buy reveal" data-buy="chain"></div>
+    </div>
+    <figure class="stage reveal" data-slot="chain.hero">
+      <canvas class="demo" data-demo="chain" aria-label="Live demo: a chain of pieces follows the pointer's path."></canvas>
+      <figcaption class="stage__hint"><span>Lead it</span></figcaption>
+    </figure>
+  </div>
+  <div class="block">
+    <ul class="grid grid--plain">
+      <li class="row reveal"><h3>One button</h3><p>The active object leads. Everything else becomes the body. Fins branch off on their own.</p></li>
+      <li class="row reveal"><h3>On the path</h3><p>Every piece follows the head’s trail, like an eel. Stop, and it rests.</p></li>
+      <li class="row reveal"><h3>Weight</h3><p>Big creatures move slow and heavy.</p></li>
+      <li class="row reveal"><h3>Loss</h3><p>How much of the move fades toward the tail.</p></li>
+      <li class="row reveal"><h3>Collide</h3><p>Pieces keep their space. No blob.</p></li>
+      <li class="row reveal"><h3>Flesh</h3><p>Organic meshes bend along. Half a million vertices, smooth.</p></li>
+    </ul>
+  </div>
+  <figure class="showcase showcase--dim reveal" data-slot="chain.showcase">
+    <img alt="Serpent made of chained pieces" loading="lazy" decoding="async">
+  </figure>
+  <div class="pricecard pricecard--small reveal" data-price="chain">
+    <div class="pricecard__name"><span>chain bUild</span></div>
+    <div class="pricecard__price" data-price-value></div>
+    <div class="buy buy--center" data-buy="chain"></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <img class="foot__mark" src="assets/img/symbol.png" alt="bUild" width="72" height="72" loading="lazy">
+  <p class="foot__line">Made in Blender, for Blender.</p>
+  <div class="foot__links">
+    <a data-link="discord" href="https://discord.gg/c6aPjYPDd" target="_blank" rel="noopener">Discord</a>
+    <a data-link="gumroad" href="https://buildyt.gumroad.com" target="_blank" rel="noopener">Gumroad</a>
+  </div>
+  <p class="foot__fine">© <span data-year>2026</span> bUild. Blender is a trademark of the Blender Foundation.</p>
+</footer>
+
+<script src="assets/config.js"></script>
+<script src="assets/demos.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
