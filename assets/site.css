@@ -377,3 +377,88 @@ kbd, .kbd {
   .js .reveal { opacity: 1; transform: none; transition: none; }
   .kbd--wheel i { animation: none; }
 }
+
+/* ================================================================
+   V2 (08.12, his "no scrolling, too much info: every add-on's major
+   points at first sight"): ONE SCREEN PER ADD-ON.
+   ================================================================ */
+html { scroll-padding-top: var(--nav-h); }
+@media (min-width: 900px) and (min-height: 640px) {
+  html { scroll-snap-type: y mandatory; }
+  .panel, .foot--slim { scroll-snap-align: start; }
+}
+.panel {
+  max-width: var(--wrap); margin: 0 auto; min-height: 100svh;
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(28px, 5vw, 80px);
+  padding: calc(var(--nav-h) + 3vh) var(--pad) 4vh;
+}
+.panel--flip .panel__copy { order: 2; }
+.panel + .panel { border-top: 1px solid var(--line); }
+.panel__copy { min-width: 0; }
+.panel .eyebrow { margin: 0; }
+
+/* his logo: word over bUild, SAME weight, SAME width (b over b, d over d) - widths fitted in site.js */
+.mark { display: flex; flex-direction: column; align-items: flex-start; line-height: .86; letter-spacing: -.04em; margin: 2.2vh 0 2.4vh; }
+.mark__word, .mark__build, #clone .mark__word, #clone .mark__build {
+  font-weight: 500; font-size: min(8.4vw, 15vh, 132px); color: var(--ink); white-space: nowrap; display: inline-block;
+}
+.js .mark:not(.is-fit) { visibility: hidden; }
+
+.hero__line { font-size: clamp(19px, min(2.1vw, 3.1vh), 28px); max-width: none; }
+
+/* the major points: key caps + a few words, two columns */
+.pts { list-style: none; margin: 3vh 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: min(1.5vh, 14px) 22px; }
+.pts li { display: flex; align-items: center; gap: 12px; min-width: 0; font-size: clamp(13px, min(1.05vw, 1.75vh), 15px); line-height: 1.25; color: var(--ink-2); }
+.pts .k { display: flex; gap: 4px; flex: none; }
+.pts kbd { min-width: 30px; height: 30px; padding: 0 8px; font-size: 12.5px; border-radius: 7px; }
+.pts .kbd--wheel { width: 24px; min-width: 24px; height: 34px; border-radius: 12px; }
+.pts .kbd--wheel i { height: 9px; width: 3px; }
+.pts .kbd--word { font: 500 12px/1 var(--sans); letter-spacing: .01em; min-width: 76px; }
+.pts .t { min-width: 0; }
+.panel .buy { margin-top: 3.4vh; }
+
+/* stage = the interactive field */
+.panel .stage { aspect-ratio: auto; height: min(76vh, 640px); max-height: calc(100svh - var(--nav-h) - 8vh); }
+.stage--compare { background: none; box-shadow: none; overflow: visible; display: flex; flex-direction: column; justify-content: center; }
+.stage--compare .compare__frame { aspect-ratio: auto; flex: 1; min-height: 0; }
+.stage--compare .compare__thumbs { margin-top: 14px; }
+
+/* clone / chain: Live demo + renders as tiny switches inside the field */
+.views { position: absolute; top: 14px; right: 14px; z-index: 3; display: flex; gap: 6px; padding: 5px; border-radius: 14px;
+  background: rgba(20,20,22,.72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: inset 0 0 0 1px var(--line); }
+.views button { position: relative; width: 52px; height: 36px; padding: 0; border: 0; border-radius: 9px; overflow: hidden; cursor: pointer;
+  background: #1c1c1f; color: var(--ink-2); font: 500 11px/1 var(--sans); opacity: .55; transition: opacity .25s, box-shadow .25s; }
+.views button img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.views button:hover { opacity: .85; }
+.views button[aria-current="true"] { opacity: 1; box-shadow: 0 0 0 2px #fff; color: var(--ink); }
+.stage .view-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2; opacity: 0; transition: opacity .45s var(--ease); pointer-events: none; }
+.stage.is-image .view-img { opacity: 1; }
+.stage.is-image .stage__hint { opacity: 0; pointer-events: none; }
+
+/* slim footer */
+.foot--slim { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px 22px; padding: 28px var(--pad); border-top: 1px solid var(--line); font-size: 13.5px; color: var(--ink-2); text-align: left; }
+.foot--slim .foot__mark { width: 22px; height: 22px; margin: 0; }
+.foot--slim a { color: var(--ink); }
+.foot--slim a:hover { text-decoration: underline; }
+.foot--slim .foot__fine { margin: 0; font-size: 12px; }
+
+@media (max-width: 899px) {
+  .panel { grid-template-columns: 1fr; min-height: 0; padding: calc(var(--nav-h) + 28px) var(--pad) 48px; gap: 28px; }
+  .panel--flip .panel__copy { order: 0; }
+  .mark__word, .mark__build, #clone .mark__word, #clone .mark__build { font-size: min(21vw, 120px); }
+  .panel .stage { height: auto; aspect-ratio: 1 / 1; max-height: none; }
+  .stage--compare .compare__frame { aspect-ratio: 16 / 11; flex: none; }
+  .pts { gap: 12px 14px; }
+  .pts li { font-size: 13.5px; }
+}
+@media (max-width: 520px) {
+  .pts { gap: 10px 10px; }
+  .pts li { flex-direction: column; align-items: flex-start; gap: 6px; font-size: 12.5px; }
+  .pts kbd { min-width: 26px; height: 26px; font-size: 11.5px; padding: 0 6px; }
+  .pts .kbd--word { min-width: 0; padding: 0 9px; }
+  .panel .buy { margin-top: 22px; }
+}
+@media (max-width: 640px) {
+  .views { top: auto; right: auto; left: 50%; bottom: 66px; transform: translateX(-50%); }
+  .views button { width: 44px; height: 30px; }
+}

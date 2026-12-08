@@ -13,6 +13,7 @@ window.BUILD = {
   currency: "€",
   discord: "https://discord.gg/c6aPjYPDd",
   gumroad: "https://buildyt.gumroad.com",
+  linktree: "https://linktr.ee/bUild.yt",        // the bUild logo top left opens this
 
   products: {
     clone: {
@@ -22,6 +23,12 @@ window.BUILD = {
       url: "https://buildyt.gumroad.com/l/clonebuild",
       images: {
         hero: "",                                   // "" = live demo (press C M W Q)
+        views: [                                    // small switches in the field: Live | these pictures
+          "assets/img/clone-1.webp",
+          "assets/img/clone-2.webp",
+          "assets/img/clone-3.webp",
+          "assets/img/how-3.webp",
+        ],
         showcase: "assets/img/clone-1.webp",        // big picture under the hero
         gallery: [                                  // up to 6, "" entries are skipped
           "assets/img/clone-3.webp",
@@ -75,7 +82,7 @@ window.BUILD = {
       url: "https://buildyt.gumroad.com",
       images: {
         hero: "",                                   // "" = live demo
-        showcase: "assets/img/chain-serpent.webp",
+        views: ["assets/img/chain-serpent.webp"],   // switches in the field
       },
     },
   },

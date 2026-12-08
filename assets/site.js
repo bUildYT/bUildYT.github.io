@@ -161,3 +161,66 @@
     });
   });
 })();
+
+/* ---- V2: Linktree logo, his wordmark fit, render switches in the field ---- */
+(function () {
+  "use strict";
+  var C = window.BUILD || { products: {} };
+  function $all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  $all('[data-link="linktree"]').forEach(function (a) { if (C.linktree) a.href = C.linktree; });
+
+  /* "blend" over "bUild": same weight, and the narrower line is spaced out until its INK is exactly
+     as wide as the other's, both inks starting at the same x (b over b, d over d). Measured on a canvas
+     with the real font, so side bearings of c / t / b count too. */
+  var cv = document.createElement("canvas").getContext("2d");
+  function ink(text, font, ls) {
+    cv.font = font; if ("letterSpacing" in cv) cv.letterSpacing = ls + "px";
+    var m = cv.measureText(text);
+    return { l: -m.actualBoundingBoxLeft, r: m.actualBoundingBoxRight };
+  }
+  function fit(mark) {
+    var a = mark.querySelector(".mark__word"), b = mark.querySelector(".mark__build");
+    [a, b].forEach(function (e) { e.style.letterSpacing = ""; e.style.marginLeft = ""; e.style.marginRight = ""; });
+    var cs = getComputedStyle(a), font = cs.fontWeight + " " + cs.fontSize + " " + cs.fontFamily;
+    var base = parseFloat(cs.letterSpacing) || 0;
+    var ia = ink(a.textContent, font, base), ib = ink(b.textContent, font, base);
+    var wa = ia.r - ia.l, wb = ib.r - ib.l;
+    var nar = wa < wb ? a : b, wide = Math.max(wa, wb), txt = nar.textContent;
+    var lo = base, hi = base + parseFloat(cs.fontSize), ls = base, it = 0;
+    if ("letterSpacing" in cv) {
+      for (; it < 30; it++) { ls = (lo + hi) / 2; var i = ink(txt, font, ls); if (i.r - i.l < wide) lo = ls; else hi = ls; }
+    } else ls = base + (wide - Math.min(wa, wb)) / Math.max(1, txt.length - 1);
+    nar.style.letterSpacing = ls + "px";
+    nar.style.marginRight = (base - ls) + "px";
+    var fa = ink(a.textContent, font, parseFloat(a.style.letterSpacing) || base), fb = ink(b.textContent, font, parseFloat(b.style.letterSpacing) || base);
+    a.style.marginLeft = (-fa.l) + "px"; b.style.marginLeft = (-fb.l) + "px";   // both inks start at x = 0
+    mark.classList.add("is-fit");
+  }
+  function fitAll() { $all(".mark").forEach(fit); }
+  (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(fitAll);
+  var t; window.addEventListener("resize", function () { clearTimeout(t); t = setTimeout(fitAll, 120); });
+  setTimeout(function () { $all(".mark:not(.is-fit)").forEach(function (m) { m.classList.add("is-fit"); }); }, 2500);
+
+  /* Live | render | render ... switches inside the field */
+  $all("[data-views]").forEach(function (stage) {
+    var p = (C.products || {})[stage.getAttribute("data-views")] || {};
+    var list = ((p.images || {}).views || []).filter(Boolean);
+    if (!list.length) return;
+    var big = new Image(); big.className = "view-img"; big.alt = ""; big.decoding = "async"; stage.appendChild(big);
+    var bar = document.createElement("div"); bar.className = "views"; stage.appendChild(bar);
+    var btns = [];
+    function pick(i) {
+      btns.forEach(function (b, j) { b.setAttribute("aria-current", j === i ? "true" : "false"); });
+      if (i === 0) stage.classList.remove("is-image");
+      else { big.src = list[i - 1]; stage.classList.add("is-image"); }
+    }
+    var live = document.createElement("button"); live.type = "button"; live.textContent = "Live"; live.setAttribute("aria-label", "Live demo");
+    live.addEventListener("click", function () { pick(0); }); bar.appendChild(live); btns.push(live);
+    list.forEach(function (src, i) {
+      var b = document.createElement("button"); b.type = "button"; b.setAttribute("aria-label", "Picture " + (i + 1));
+      var im = new Image(); im.src = src; im.alt = ""; im.loading = "lazy"; b.appendChild(im);
+      b.addEventListener("click", function () { pick(i + 1); }); bar.appendChild(b); btns.push(b);
+    });
+    pick(0);
+  });
+})();
