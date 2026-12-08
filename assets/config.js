@@ -68,10 +68,10 @@ window.BUILD = {
     },
 
     time: {
-      status: "soon",
+      status: "live",
       price: 19.99,
       was: null,
-      url: "https://buildyt.gumroad.com",
+      url: "https://buildyt.gumroad.com/l/timebuild",
       images: { hero: "" },                         // "" = live demo
     },
 
