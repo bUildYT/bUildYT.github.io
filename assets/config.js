@@ -44,18 +44,18 @@ window.BUILD = {
     },
 
     blend: {
-      status: "soon",
+      status: "live",
       price: 19.99,
       was: null,
-      url: "https://buildyt.gumroad.com",
+      url: "https://buildyt.gumroad.com/l/blendbuild",
       images: { hero: "" },                         // "" = live demo
     },
 
     bake: {
-      status: "soon",
+      status: "live",
       price: 19.99,
       was: null,
-      url: "https://buildyt.gumroad.com",
+      url: "https://buildyt.gumroad.com/l/bakebuild",
       images: {
         // before / after slider: high sculpt left, baked low right
         high: "assets/img/bake-dragon-high.webp",
@@ -76,10 +76,10 @@ window.BUILD = {
     },
 
     chain: {
-      status: "soon",
+      status: "live",
       price: 14.99,
       was: null,
-      url: "https://buildyt.gumroad.com",
+      url: "https://buildyt.gumroad.com/l/chainbuild",
       images: {
         hero: "",                                   // "" = live demo
         views: ["assets/img/chain-serpent.webp"],   // switches in the field
