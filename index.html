@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <title>clone bUild — Smart Shift D for Blender</title>
-<meta name="description" content="clone bUild for Blender: Shift D, but it clones arrays. Every feature live in your browser: scroll for copies, spirals, mirror, circle. €9.99 on Gumroad.">
+<meta name="description" content="clone bUild for Blender: one object to something epic in a few keys. Real objects, no modifiers, no geometry nodes. Try it live. €9.99 on Gumroad.">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="clone bUild — Smart Shift D for Blender">
-<meta property="og:description" content="Shift D. Now it clones arrays. Every feature live in your browser. €9.99 (−50%).">
+<meta property="og:description" content="One object to something epic in a few keys. Real objects. No modifiers, no geometry nodes. €9.99 (−50%).">
 <meta property="og:image" content="https://buildyt.github.io/assets/img/og.jpg">
 <meta property="og:url" content="https://buildyt.github.io/">
 <meta property="og:type" content="website">
@@ -21,39 +21,32 @@
 <script type="importmap">{ "imports": { "three": "https://unpkg.com/three@0.170.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/" } }</script>
 </head>
 <body>
-<canvas id="c" aria-hidden="true"></canvas>
+<canvas id="c" aria-label="Live demo of clone bUild"></canvas>
 
 <header class="top">
   <a class="brand" href="https://linktr.ee/bUild.yt" target="_blank" rel="noopener"><img src="assets/img/symbol.png" alt="" width="22" height="22"><span>clone bUild</span></a>
-  <p class="tag">Shift&nbsp;D for Blender. <span>Now it clones arrays.</span></p>
-  <a class="buy" href="https://buildyt.gumroad.com/l/clonebuild" target="_blank" rel="noopener">
-    <span class="pr"><s>€19.99</s><b>€9.99</b></span><span class="off">−50%</span><span class="go">Get it</span>
-  </a>
+  <p class="tag">One object. A few keys. <span>Real objects, no modifiers, no geometry nodes.</span></p>
 </header>
 
-<main class="grid">
-  <figure class="t" data-p="shiftd"><div class="fld"><span>Copies</span><b></b></div><figcaption><span class="k"><kbd>Shift</kbd><kbd>D</kbd></span><span class="dim">Blender. One copy.</span></figcaption></figure>
-  <figure class="t t--hero" data-p="smart"><div class="fld"><span>Copies</span><b></b></div><figcaption><span class="k"><kbd>Shift</kbd><kbd>D</kbd></span><span>clone bUild. Scroll.</span></figcaption></figure>
-  <figure class="t" data-p="row"><div class="fld"><span>Copies</span><b></b></div><figcaption><span class="k"><kbd class="wheel"><i></i></kbd></span><span>A row.</span></figcaption></figure>
-  <figure class="t" data-p="horns"><div class="fld"><span>Copies</span><b></b></div><figcaption><span class="k"><kbd>G</kbd><kbd>R</kbd><kbd>S</kbd></span><span>Horns. Spines.</span></figcaption></figure>
-  <figure class="t" data-p="spiral"><div class="fld"><span>Copies</span><b></b></div><figcaption><span class="k"><kbd>R</kbd></span><span>Past 360°. Spirals.</span></figcaption></figure>
-  <figure class="t" data-p="circle"><div class="fld"><span>Copies</span><b></b></div><figcaption><span class="k"><kbd>C</kbd></span><span>Around the 3D cursor.</span></figcaption></figure>
-  <figure class="t" data-p="mirror"><div class="fld"><span>Copies</span><b></b></div><figcaption><span class="k"><kbd>M</kbd></span><span>Mirrored.</span></figcaption></figure>
-  <figure class="t" data-p="arch"><div class="fld"><span>Middle</span><b></b></div><figcaption><span class="k"><kbd>V</kbd></span><span>Bend the middle.</span></figcaption></figure>
-  <figure class="t" data-p="fill"><div class="fld"><span>Gap</span><b></b></div><figcaption><span class="k"><kbd>F</kbd></span><span>Edge to edge.</span></figcaption></figure>
-  <figure class="t" data-p="surface"><div class="fld"><span>Copies</span><b></b></div><figcaption><span class="k"><kbd>T</kbd></span><span>On any surface.</span></figcaption></figure>
-  <figure class="t" data-p="area"><div class="fld"><span>Copies</span><b></b></div><figcaption><span class="k"><kbd>A</kbd></span><span>Fill an area.</span></figcaption></figure>
-  <figure class="t" data-p="random"><div class="fld"><span>Random</span><b></b></div><figcaption><span class="k"><kbd>K</kbd></span><span>A bit random.</span></figcaption></figure>
-  <figure class="t" data-p="twist"><div class="fld"><span>Twist</span><b></b></div><figcaption><span class="k"><kbd>W</kbd></span><span>Twist.</span></figcaption></figure>
-  <figure class="t" data-p="chain"><div class="fld"><span>Copies</span><b></b></div><figcaption><span class="k"><kbd>Q</kbd></span><span>Every 2nd turned.</span></figcaption></figure>
-  <figure class="t" data-p="stairs"><div class="fld"><span>Copies</span><b></b></div><figcaption><span class="k"><kbd>R</kbd><kbd>G</kbd></span><span>Turn and rise.</span></figcaption></figure>
-  <figure class="t t--text"><div><p class="big">Every key is yours.</p><p>Change any shortcut in the N&nbsp;panel.</p></div></figure>
-</main>
+<div class="cap" aria-live="polite"><span class="cap__k" id="capk"></span><span id="capt"></span></div>
 
-<footer class="foot">
-  <p class="hint"><span class="mouse">Scroll over a picture = more or less · drag = turn it.</span><span class="touch">Swipe sideways on a picture = more or less.</span> Live preview, the real thing runs in Blender.</p>
-  <a class="buy buy--foot" href="https://buildyt.gumroad.com/l/clonebuild" target="_blank" rel="noopener"><span class="pr"><s>€19.99</s><b>€9.99</b></span><span class="off">−50%</span><span class="go">Get clone bUild on Gumroad</span></a>
-</footer>
+<aside class="outl" aria-label="Outliner">
+  <div class="outl__h">Outliner</div>
+  <ul id="obs"></ul>
+  <div class="outl__f"><span>Modifiers</span><b>0</b></div>
+  <div class="outl__f"><span>Geometry Nodes</span><b>0</b></div>
+</aside>
+
+<div class="step">
+  <div class="dots" id="dots"></div>
+  <button id="next" class="next"><span class="next__l">Next</span><span class="k" id="nextk"></span><span id="nextt"></span></button>
+  <p class="hint"><span class="mouse">Click, or press the key yourself · scroll = copies · drag = look around</span><span class="touch">Tap Next · drag = look around</span></p>
+</div>
+
+<a class="buy" href="https://buildyt.gumroad.com/l/clonebuild" target="_blank" rel="noopener">
+  <span class="pr"><s>€19.99</s><b>€9.99</b></span><span class="off">−50%</span><span class="go">Get it on Gumroad</span>
+</a>
+<noscript><p class="hint">This demo needs JavaScript. <a href="stills.html">See the pictures instead.</a></p></noscript>
 <script type="module" src="assets/app.js"></script>
 </body>
 </html>
