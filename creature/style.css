@@ -59,3 +59,11 @@ header { display: flex; align-items: center; gap: 12px; } .lab { margin: 0 auto;
 @media (prefers-reduced-motion: reduce) { .talk { overflow-x: auto; } .talk .run { animation: none; } .talk .run ul + ul, .pz { display: none; } }
 .sc { z-index: 0; } .talk .run ul { flex: none; width: max-content; } .talk .run { min-width: max-content; }
 @media (max-width: 760px) { .lg { font-size: 29px; } .top img.shot { height: calc(100% - 148px); } } @media (max-width: 760px) and (max-height: 680px) { .lg { font-size: 24px; } .say { padding-top: 10px; } .say h3 { font-size: 16.5px; } .top img.shot { top: 30px; height: calc(100% - 136px); } }
+/* V4: the name is the first thing you read, top left, one quiet line under it */
+.say { z-index: 4; text-align: left; padding: 24px 22px 70px; pointer-events: none; } .say .lg { font-size: clamp(50px, 4.6vw, 82px); } .say p { display: block; margin-top: 16px; font-size: clamp(16px, 1.25vw, 20px); font-weight: 500; color: #c7c7cc; letter-spacing: -.02em; }
+.top:has(.hero.on) .say { background: linear-gradient(rgba(0,0,0,.86) 45%, transparent); }
+.top img.shot { top: 150px; height: calc(100% - 270px); } .bar { padding-top: 60px; } .buy { flex: 1; justify-content: space-between; } .dn { bottom: 90px; }
+@media (max-width: 1240px) and (min-width: 761px) { .say .lg { font-size: 46px; } .say p { margin-top: 10px; } .top img.shot { top: 60px; left: 22%; width: 78%; height: calc(100% - 150px); } }
+@media (max-width: 760px) { .say { padding: 13px 12px 40px; } .say .lg { font-size: 35px; padding: 0 0 2px; } .say p { font-size: 13px; line-height: 1.2; margin-top: 7px; } .top img.shot { top: 88px; height: calc(100% - 150px); } .dn { bottom: 62px; width: 32px; height: 32px; } .bar { padding-top: 36px; } }
+@media (max-width: 760px) and (max-height: 680px) { .say { padding-top: 11px; } .say .lg { font-size: 29px; } .say p { font-size: 12px; margin-top: 5px; } .top img.shot { top: 72px; height: calc(100% - 128px); } }
+.say .lg.game { margin-top: -.18em; margin-bottom: -.06em; } .say p { white-space: nowrap; }
