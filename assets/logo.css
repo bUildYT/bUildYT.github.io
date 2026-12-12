@@ -1,0 +1,7 @@
+/* stacked logo: name exactly as wide as bUild (letter spacing measured on the ink of Outfit 500) */
+.lg { font-family: "Outfit", sans-serif; font-weight: 500; line-height: .84; letter-spacing: 0; white-space: nowrap; }
+.lg span { display: block; }
+.lg.clone span { margin-left: -.0313em; } .lg.clone span + span { letter-spacing: .0282em; margin-left: -.0625em; }
+.lg.bone span { letter-spacing: .0192em; margin-left: -.0625em; } .lg.bone span + span { letter-spacing: 0; }
+.lg.game { line-height: .96; } .lg.game span { margin-left: -.0313em; } .lg.game span + span { letter-spacing: .0739em; margin-left: -.0625em; }
+.lg.blend span { margin-left: -.0625em; } .lg.blend span + span { letter-spacing: .0403em; }
