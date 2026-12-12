@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>clone bUild — Smart Shift D for Blender</title>
-<meta name="description" content="clone bUild for Blender: Shift D, but it clones arrays. Spirals, circles, mirrors, stairs, whole cities. No modifiers, no geometry nodes. €9.99 on Gumroad.">
+<title>Walk in Blender | game bUild</title>
+<meta name="description" content="game bUild is the Blender add-on that lets you walk through your own scene with W A S D, live in the viewport. Or play as your own creature.">
 <meta name="theme-color" content="#000000">
-<meta property="og:title" content="clone bUild — Smart Shift D for Blender">
-<meta property="og:description" content="One turret to a whole city in a few keys. No modifiers, no geometry nodes. €9.99 (−50%).">
-<meta property="og:image" content="https://buildyt.github.io/assets/img/og.jpg">
+<meta property="og:title" content="Walk in Blender.">
+<meta property="og:description" content="The add-on that lets you walk through your own scene with W A S D, live in the viewport.">
+<meta property="og:image" content="https://buildyt.github.io/walk/og.jpg">
 <meta property="og:url" content="https://buildyt.github.io/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -17,21 +17,40 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/v8.css">
+<link rel="stylesheet" href="walk/walk.css">
 </head>
 <body>
-<header class="nav">
-  <a class="brand" href="https://linktr.ee/bUild.yt" target="_blank" rel="noopener"><img src="assets/img/symbol.png" alt="" width="22" height="22"><span>clone bUild</span></a>
-  <p class="claim">Smart Shift D for Blender. <span>No modifiers. No geometry nodes.</span></p>
-  <a class="buy" href="https://buildyt.gumroad.com/l/clonebuild" target="_blank" rel="noopener"><span class="pr"><s>€19.99</s><b>€9.99</b></span><span class="off">−50%</span><span class="go">Get it on Gumroad</span></a>
+<header>
+  <a class="brand" href="https://linktr.ee/bUild.yt" target="_blank" rel="noopener"><img src="assets/img/symbol.png" alt="" width="22" height="22">bUild</a>
+  <p class="need">Add-ons for Blender 5.2 and newer</p>
 </header>
-
-<main class="stage">
-  <div class="cap" aria-live="polite"><span class="k" id="k"></span><span id="t"></span></div>
-  <div class="book" id="book" role="img" aria-label="Flip book of the clone bUild features"></div>
+<main>
+  <section class="hero card">
+    <video id="v" src="walk/walk.mp4" poster="walk/poster.jpg" autoplay muted loop playsinline aria-label="Walking through a world live in the Blender viewport"></video>
+    <div class="txt">
+      <h1>Walk in Blender.</h1>
+      <p><b>game bUild</b> <span class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span> <span id="cap" aria-live="polite">Run through your own scene.</span></p>
+    </div>
+    <a class="buy big" href="https://buildyt.gumroad.com/l/gamebuild" target="_blank" rel="noopener"><b>€9.99</b><i>Get game bUild</i></a>
+  </section>
+  <nav id="ch" aria-label="What you can do">
+    <button data-t="0" data-c="Run through your own scene."><img src="walk/1.jpg" alt=""><span>Run</span><i></i></button>
+    <button data-t="4.23" data-c="Explore it from the inside."><img src="walk/2.jpg" alt=""><span>Explore</span><i></i></button>
+    <button data-t="7.63" data-c="Your scene is the level."><img src="walk/3.jpg" alt=""><span>World</span><i></i></button>
+    <button data-t="10.38" data-c="Live in the viewport. No export."><img src="walk/4.jpg" alt=""><span>Live</span><i></i></button>
+    <button data-t="13.38" data-c="Or play as your own creature."><img src="walk/5.jpg" alt=""><span>Creature</span><i></i></button>
+  </nav>
+  <section class="card side">
+    <video src="creature/clone.mp4" poster="creature/clone.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+    <div class="txt"><h2><a class="over" href="clone/">clone bUild</a></h2><p>Build the world. Shift D makes arrays.</p></div>
+    <a class="buy" href="https://buildyt.gumroad.com/l/clonebuild" target="_blank" rel="noopener" aria-label="Get clone bUild, 9.99 euros"><b>€9.99</b><i>Get it</i></a>
+  </section>
+  <section class="card side">
+    <video src="creature/bone.mp4" poster="creature/bone.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+    <div class="txt"><h2><a class="over" href="https://buildyt.gumroad.com/l/coxgtgq" target="_blank" rel="noopener">bone bUild</a></h2><p>Rig the creature. Bones that flow.</p></div>
+    <a class="buy" href="https://buildyt.gumroad.com/l/coxgtgq" target="_blank" rel="noopener" aria-label="Get bone bUild, 14.99 euros"><b>€14.99</b><i>Get it</i></a>
+  </section>
 </main>
-
-<nav class="chips" id="chips" aria-label="Features"></nav>
-<script src="assets/v8.js"></script>
+<script src="walk/walk.js"></script>
 </body>
 </html>
