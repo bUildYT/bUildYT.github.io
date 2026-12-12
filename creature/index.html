@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clone it. Rig it. Play it. | bUild for Blender</title>
+<meta name="description" content="The colosseum creature, made with three Blender add-ons: clone bUild, bone bUild and game bUild. Walk it yourself with W A S D.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Clone it. Rig it. Play it.">
+<meta property="og:description" content="Three Blender add-ons, one colosseum creature. Walk it yourself with W A S D.">
+<meta property="og:image" content="https://buildyt.github.io/creature/og.jpg">
+<meta property="og:url" content="https://buildyt.github.io/creature/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="https://linktr.ee/bUild.yt" target="_blank" rel="noopener"><img src="../assets/img/symbol.png" alt="" width="22" height="22">bUild</a>
+  <h1>Clone it. Rig it. Play it.</h1>
+  <p class="need">For Blender 5.2 and newer</p>
+</header>
+<main>
+  <a class="card" href="https://buildyt.gumroad.com/l/clonebuild" target="_blank" rel="noopener">
+    <video src="clone.mp4" poster="clone.jpg" autoplay muted loop playsinline aria-label="Colosseum arches cloned into a creature"></video>
+    <div class="txt"><h2>clone bUild</h2><p>Shift D now makes whole arrays.</p></div>
+    <span class="buy"><b>€9.99</b><i>Get it</i></span>
+  </a>
+  <a class="card" href="https://buildyt.gumroad.com/l/coxgtgq" target="_blank" rel="noopener">
+    <video src="bone.mp4" poster="bone.jpg" autoplay muted loop playsinline aria-label="A creature with fluid bones"></video>
+    <div class="txt"><h2>bone bUild</h2><p>Bones that flow. One click, live.</p></div>
+    <span class="buy"><b>€14.99</b><i>Get it</i></span>
+  </a>
+  <a class="card" href="https://buildyt.gumroad.com/l/gamebuild" target="_blank" rel="noopener">
+    <video src="game.mp4" poster="game.jpg" autoplay muted loop playsinline aria-label="Walking the colosseum creature live in Blender"></video>
+    <div class="txt"><h2>game bUild</h2><p>Walk it with <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> <em>This creature is included.</em></p></div>
+    <span class="buy"><b>€9.99</b><i>Get it</i></span>
+  </a>
+</main>
+<script>
+// iOS low power mode blocks autoplay: start on the first touch
+addEventListener('touchstart', () => document.querySelectorAll('video').forEach(v => v.play().catch(() => {})), { once: true, passive: true });
+</script>
+</body>
+</html>
