@@ -1,12 +1,21 @@
-// every card scrolls on its own; videos load and play only while you can see them
+// the page stands still. Clips play only in the card under the mouse (or the one you scroll on a phone)
 (function () {
-  document.querySelectorAll('.card').forEach(function (c) {
+  var cards = [].slice.call(document.querySelectorAll('.card')), act = null;
+  function upd() {
+    cards.forEach(function (c) {
+      var box = c.getBoundingClientRect();
+      c.querySelectorAll('video').forEach(function (v) {
+        var r = v.getBoundingClientRect(), seen = r.bottom > box.top + 30 && r.top < box.bottom - 120;
+        if (c === act && seen) { if (v.dataset.src) { v.src = v.dataset.src; delete v.dataset.src; } if (v.paused) v.play().catch(function () {}); } else if (!v.paused) v.pause();
+      });
+    });
+  }
+  cards.forEach(function (c) {
     var sc = c.querySelector('.sc'), dn = c.querySelector('.dn');
-    sc.addEventListener('scroll', function () { c.classList.toggle('in', sc.scrollTop > 24); }, { passive: true });
-    dn.addEventListener('click', function () { sc.scrollTo({ top: sc.clientHeight * .8, behavior: 'smooth' }); });
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { var v = e.target; if (e.isIntersecting) { if (v.dataset.src) { v.src = v.dataset.src; delete v.dataset.src; } v.play().catch(function () {}); } else v.pause(); }); }, { root: sc, rootMargin: '10% 0px' });
-    c.querySelectorAll('video').forEach(function (v) { io.observe(v); });
+    function on() { if (act !== c) { act = c; } upd(); }
+    c.addEventListener('pointerenter', on); c.addEventListener('focusin', on); c.addEventListener('touchstart', on, { passive: true });
+    c.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse' && act === c) { act = null; upd(); } });
+    sc.addEventListener('scroll', function () { c.classList.toggle('in', sc.scrollTop > 24); if (act === c) upd(); }, { passive: true });
+    dn.addEventListener('click', function () { on(); sc.scrollTo({ top: sc.clientHeight * .8, behavior: 'smooth' }); });
   });
-  // iOS low power mode blocks autoplay: start on the first touch
-  addEventListener('touchstart', function () { document.querySelectorAll('video[src]').forEach(function (v) { v.play().catch(function () {}); }); }, { once: true, passive: true });
 })();

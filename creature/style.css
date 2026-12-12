@@ -13,7 +13,7 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(4, m
 .sc { position: absolute; inset: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; padding-bottom: 120px; } .sc::-webkit-scrollbar { display: none; }
 .sc > * { flex: none; }
 .top { height: calc(100cqh); } .card { container-type: size; }
-.top video { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; }
+.top img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; }
 figure { padding: 12px 12px 0; } figure video, figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 14px; background: #000; }
 figcaption { padding: 10px 6px 12px; font-size: 16px; font-weight: 500; text-wrap: balance; }
 .end { padding: 10px 18px 20px; color: #b4b4ba; font-size: 15px; text-wrap: pretty; }
@@ -26,7 +26,6 @@ kbd { display: inline-grid; place-items: center; min-width: 23px; height: 23px; 
 /* old price laps over the new one */
 .pr { position: relative; display: inline-block; padding-top: 11px; line-height: 1; white-space: nowrap; } .pr.one { padding-top: 0; }
 .pr s, .pr small { position: absolute; left: -6px; top: -3px; font-size: 13px; font-weight: 500; letter-spacing: -.02em; color: #b0b0b6; text-decoration-color: #d0d0d5; }
-.off { position: absolute; z-index: 2; top: 14px; right: 14px; font-size: 13px; font-weight: 700; line-height: 1; padding: 7px 10px; border-radius: 99px; background: var(--ink); color: #000; pointer-events: none; }
 .dn { position: absolute; z-index: 2; left: 50%; bottom: 96px; width: 38px; height: 38px; margin-left: -19px; border-radius: 99px; display: grid; place-items: center; background: rgba(28,28,30,.8); box-shadow: inset 0 0 0 1px var(--line); transition: opacity .2s; animation: nod 2.4s ease-in-out infinite; }
 .in .dn { opacity: 0; pointer-events: none; }
 @keyframes nod { 50% { transform: translateY(5px); } }
@@ -35,11 +34,13 @@ kbd { display: inline-grid; place-items: center; min-width: 23px; height: 23px; 
   header { padding: 10px 14px; } main { grid-template-columns: 1fr 1fr; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 0 8px max(8px, env(safe-area-inset-bottom)); }
   .card { border-radius: 18px; } .bar { flex-direction: column; align-items: stretch; gap: 10px; padding: 44px 8px 8px; } .lg { font-size: 34px; padding: 0 0 0 5px; }
   .buy { justify-content: space-between; padding: 4px 4px 4px 12px; border-radius: 13px; } .buy b { font-size: 17px; } .buy i { padding: 10px 12px; font-size: 13px; border-radius: 10px; } .pr s, .pr small { font-size: 11px; }
-  .off { top: 9px; right: 9px; font-size: 11.5px; padding: 5px 8px; } .dn { left: auto; right: 10px; bottom: 68px; width: 36px; height: 36px; }
+  .dn { left: auto; right: 10px; bottom: 68px; width: 36px; height: 36px; }
   .sc { padding-bottom: 130px; } figure { padding: 8px 8px 0; } figcaption { font-size: 13.5px; padding: 7px 4px 8px; } .end { font-size: 13px; padding: 8px 12px 14px; } kbd { min-width: 19px; height: 19px; font-size: 11px; padding: 0 5px; margin-right: 3px; }
 }
 @media (prefers-reduced-motion: reduce) { .dn { animation: none; } }
 .dn { z-index: 4; color: #fff; background: rgba(44,44,47,.92); }
-.pr:has(small) { min-width: 74px; }
 .in .bar { background: linear-gradient(transparent, #0b0b0c 46%); }
-@media (max-width: 760px) { .pr:has(small) { min-width: 62px; } }
+/* 12.12 bigger old price, still lapping over the new one; clips stand still until you look at that card */
+.pr { padding-top: 15px; } .pr.one { padding-top: 0; }
+.pr s { font-size: 17px; font-weight: 600; left: -8px; top: -4px; color: #d2d2d7; text-decoration-thickness: 1.5px; text-decoration-color: #fff; }
+@media (max-width: 760px) { .pr { padding-top: 13px; } .pr.one { padding: 5px 0; } .pr s { font-size: 14.5px; left: -6px; top: -3px; } }
