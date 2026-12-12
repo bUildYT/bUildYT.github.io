@@ -6,10 +6,11 @@
       var box = c.getBoundingClientRect();
       c.querySelectorAll('video').forEach(function (v) {
         var r = v.getBoundingClientRect(), seen = r.bottom > box.top + 30 && r.top < box.bottom - 120;
-        if (c === act && seen) { if (v.dataset.src) { v.src = v.dataset.src; delete v.dataset.src; } if (v.paused) v.play().catch(function () {}); } else if (!v.paused) v.pause();
+        if (c === act && seen) { if (v.dataset.src) { v.src = v.dataset.src; delete v.dataset.src; } if (v.paused) v.play().catch(function () {}); } else { if (!v.paused) v.pause(); if (c !== act) v.classList.remove('on'); }
       });
     });
   }
+  document.querySelectorAll('.hero').forEach(function (v) { v.addEventListener('timeupdate', function () { if (!v.paused) v.classList.add('on'); }); });
   cards.forEach(function (c) {
     var sc = c.querySelector('.sc'), dn = c.querySelector('.dn');
     function on() { if (act !== c) { act = c; } upd(); }

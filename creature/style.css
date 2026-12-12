@@ -44,3 +44,5 @@ kbd { display: inline-grid; place-items: center; min-width: 23px; height: 23px; 
 .pr { padding-top: 15px; } .pr.one { padding-top: 0; }
 .pr s { font-size: 17px; font-weight: 600; left: -8px; top: -4px; color: #d2d2d7; text-decoration-thickness: 1.5px; text-decoration-color: #fff; }
 @media (max-width: 760px) { .pr { padding-top: 13px; } .pr.one { padding: 5px 0; } .pr s { font-size: 14.5px; left: -6px; top: -3px; } }
+/* main video fades in over the still while the mouse is on the card */
+.top { position: relative; } .top .hero { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; opacity: 0; transition: opacity .35s; } .top .hero.on { opacity: 1; }
