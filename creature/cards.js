@@ -20,3 +20,9 @@
     dn.addEventListener('click', function () { on(); sc.scrollTo({ top: sc.clientHeight * .8, behavior: 'smooth' }); });
   });
 })();
+// comment banner: the list twice, moved by half = endless
+(function () {
+  var t = document.querySelector('.talk'), u = t.querySelector('ul'), r = document.createElement('div'), c = u.cloneNode(true), b = document.querySelector('.pz');
+  r.className = 'run'; c.setAttribute('aria-hidden', 'true'); t.appendChild(r); r.appendChild(u); r.appendChild(c); r.style.setProperty('--t', Math.round(u.scrollWidth / 38) + 's');
+  b.addEventListener('click', function () { var s = t.classList.toggle('stop'); b.setAttribute('aria-pressed', s); b.setAttribute('aria-label', s ? 'Play comments' : 'Pause comments'); });
+})();
