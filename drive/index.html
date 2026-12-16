@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>drive bUild | Drive anything you build in Blender</title>
+<meta name="description" content="drive bUild is a smart bone system for Blender: center, seat, wheel and cannon bones. Parent anything to them and it becomes a car, plane or ship you drive with W A S D. Cannons shoot any object.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="drive bUild. Drive anything you build.">
+<meta property="og:description" content="Parent anything to a few smart bones: car, plane or ship. W A S D, sit in with E, cannons shoot any object.">
+<meta property="og:image" content="https://buildyt.github.io/drive/og.jpg">
+<meta property="og:url" content="https://buildyt.github.io/drive/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Outfit:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/logo.css?2">
+<link rel="stylesheet" href="../assets/ride.css">
+<link rel="stylesheet" href="../assets/deal.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="../"><img src="../assets/img/symbol.png" alt="" width="22" height="22">bUild</a>
+  <nav class="sw" aria-label="Add-ons"><a href="../walk/">walk</a><a href="./" aria-current="page">drive</a></nav>
+</header>
+<main>
+  <section class="stage">
+    <!-- CLIP SLOT: drop drive/drive.mp4 here. Until it exists the stills below show instead.
+         When it exists, give each key button a data-t (second where its part starts), like the walk page. -->
+    <video id="v" src="drive.mp4" poster="poster.jpg" autoplay muted loop playsinline aria-label="A pumpkin car built on drive bUild bones, firing potatoes"></video>
+    <img class="still drv" src="poster.jpg" alt="A pumpkin car with a skeleton driver firing potatoes from its cannon">
+    <div class="say">
+      <h1 class="lg drive" aria-label="drive bUild"><span>drive</span><span>bUild</span></h1>
+      <p>Build it. Then drive it.</p>
+      <small>From any parts, on a few smart bones. Drive it, fly it or sail it, with cannons that aim where you look.</small>
+    </div>
+    <div class="low">
+      <div>
+        <ul class="kp" aria-label="What you can do">
+          <li><button data-img="0" data-c="Drive"><span class="kc"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span>Drive<i></i></button></li>
+          <li><button data-img="0" data-c="Sit in"><span class="kc"><kbd>E</kbd></span>Sit in<i></i></button></li>
+          <li><button data-img="0" data-c="Fire"><span class="kc"><kbd>F</kbd></span>Fire anything<i></i></button></li>
+          <li><button data-img="0" data-c="Film it"><span class="kc"><kbd>F7</kbd></span>Film it<i></i></button></li>
+        </ul>
+        <p class="both">Works alone, or with <a href="../walk/">walk bUild</a>: your human walks up, <kbd>E</kbd>, and drives.</p>
+      </div>
+      <div class="deal-box">
+        <span class="tag">Christmas −50 %</span>
+        <!-- SHOP LINK: the only Gumroad URL on this page -->
+        <a class="buy" href="https://buildyt.gumroad.com/l/drivebuild/drive10" target="_blank" rel="noopener" aria-label="Get drive bUild, €9.99"><span class="pr"><s>€19.99</s><b>€9.99</b></span><i>Get drive bUild</i></a>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="../assets/deal.js"></script>
+<script src="../assets/ride.js"></script>
+</body>
+</html>

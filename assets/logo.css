@@ -5,3 +5,5 @@
 .lg.bone span { letter-spacing: .0192em; margin-left: -.0625em; } .lg.bone span + span { letter-spacing: 0; }
 .lg.game { line-height: .96; } .lg.game span { margin-left: -.0313em; } .lg.game span + span { letter-spacing: .0739em; margin-left: -.0625em; }
 .lg.blend span { margin-left: -.0625em; } .lg.blend span + span { letter-spacing: .0403em; }
+/* 16.12 walk + drive: bUild stays the foundation, the word above is scaled to its ink width (Outfit 500 ink: bUild 2205, walk 2070, drive 2199) */
+.lg.walk span:first-child { --k: 1.0652; --x: .0591em; } .lg.drive span:first-child { --k: 1.0027; --x: .0318em; }

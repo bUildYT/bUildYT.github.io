@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Walk in Blender | game bUild</title>
-<meta name="description" content="game bUild is the Blender add-on that lets you walk through your own scene with W A S D, live in the viewport. Or play as your own creature.">
+<title>walk bUild | Walk your Blender scene like a game</title>
+<meta name="description" content="walk bUild is the Blender add-on for everything alive with a rig: walk, run and fly through your own scene with W A S D, play any creature, ride it, keyframe the walk and film it.">
 <meta name="theme-color" content="#000000">
-<meta property="og:title" content="Walk in Blender.">
-<meta property="og:description" content="The add-on that lets you walk through your own scene with W A S D, live in the viewport.">
-<meta property="og:image" content="https://buildyt.github.io/walk/og.jpg">
+<meta property="og:title" content="walk bUild. Play any rig with W A S D.">
+<meta property="og:description" content="W A S D through your own Blender scene. A human made of bones, any creature rig, ride it, film it.">
+<meta property="og:image" content="https://buildyt.github.io/walk/og.jpg?2">
 <meta property="og:url" content="https://buildyt.github.io/walk/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -17,42 +17,42 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Outfit:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="walk.css">
-<link rel="stylesheet" href="../assets/logo.css">
+<link rel="stylesheet" href="../assets/logo.css?2">
+<link rel="stylesheet" href="../assets/ride.css">
 <link rel="stylesheet" href="../assets/deal.css">
 </head>
 <body>
 <header>
-  <a class="brand" href="https://linktr.ee/bUild.yt" target="_blank" rel="noopener"><img src="../assets/img/symbol.png" alt="" width="22" height="22">bUild</a>
+  <a class="brand" href="../"><img src="../assets/img/symbol.png" alt="" width="22" height="22">bUild</a>
+  <nav class="sw" aria-label="Add-ons"><a href="./" aria-current="page">walk</a><a href="../drive/">drive</a></nav>
 </header>
 <main>
-  <section class="hero card">
-    <video id="v" src="walk.mp4" poster="poster.jpg" autoplay muted loop playsinline aria-label="Walking through a world live in the Blender viewport"></video>
-    <div class="txt">
-      <h1>Walk in Blender.</h1>
-      <p><b>game bUild</b> <span class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span> <span id="cap" aria-live="polite">Run through your own scene.</span></p>
+  <section class="stage">
+    <video id="v" src="walk.mp4" poster="poster.jpg" autoplay muted loop playsinline aria-label="A bone character runs, flies and climbs through scenes live in the Blender viewport"></video>
+    <div class="say">
+      <h1 class="lg walk" aria-label="walk bUild"><span>walk</span><span>bUild</span></h1>
+      <p>Play any rig with W A S D.</p>
+      <small>Human, beast, dragon, wall-crawler, right in your scene. Ride it with E. Every step stays as keyframes.</small>
     </div>
-    <a class="buy big" href="https://buildyt.gumroad.com/l/gamebuild/launch10" target="_blank" rel="noopener"><span class="pr"><s>€19.99</s><b>€9.99</b></span><i>Get game bUild</i></a>
-  </section>
-  <nav id="ch" aria-label="What you can do">
-    <button data-t="0" data-c="Run through your own scene."><img src="1.jpg" alt=""><span>Run</span><i></i></button>
-    <button data-t="4.23" data-c="Explore it from the inside."><img src="2.jpg" alt=""><span>Explore</span><i></i></button>
-    <button data-t="7.63" data-c="Your scene is the level."><img src="3.jpg" alt=""><span>World</span><i></i></button>
-    <button data-t="10.38" data-c="Live in the viewport. No export."><img src="4.jpg" alt=""><span>Live</span><i></i></button>
-    <button data-t="13.38" data-c="Or play as your own creature."><img src="5.jpg" alt=""><span>Creature</span><i></i></button>
-  </nav>
-  <section class="card side">
-    <img class="pic" src="../creature/still/clone.jpg" alt="">
-    <div class="txt"><a class="over" href="../clone/"><h2 class="lg clone" aria-label="clone bUild"><span>clone</span><span>bUild</span></h2></a></div>
-    <a class="buy" href="https://buildyt.gumroad.com/l/clonebuild/clone10" target="_blank" rel="noopener" aria-label="Get clone bUild, 9.99 euros"><span class="pr"><s aria-label="before €19.99">€19.99</s><b>€9.99</b></span><i>Get it</i></a>
-  </section>
-  <section class="card side">
-    <img class="pic" src="../creature/still/bone.jpg" alt="">
-    <div class="txt"><a class="over" href="https://buildyt.gumroad.com/l/coxgtgq/bone5" target="_blank" rel="noopener"><h2 class="lg bone" aria-label="bone bUild"><span>bone</span><span>bUild</span></h2></a></div>
-    <a class="buy" href="https://buildyt.gumroad.com/l/coxgtgq/bone5" target="_blank" rel="noopener" aria-label="Get bone bUild, 14.99 euros"><span class="pr"><s aria-label="before €19.99">€19.99</s><b>€14.99</b></span><i>Get it</i></a>
+    <div class="low">
+      <div>
+        <ul class="kp" aria-label="What you can do">
+          <li><button data-t="0" data-c="Walk"><span class="kc"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span>Walk<i></i></button></li>
+          <li><button data-t="4.23" data-c="Fly"><span class="kc"><kbd>Space</kbd><b class="x">×2</b></span>Fly<i></i></button></li>
+          <li><button data-t="10.38" data-c="Film it"><span class="kc"><kbd>F7</kbd></span>Keep every step<i></i></button></li>
+          <li><button data-t="13.38" data-c="Ride"><span class="kc"><kbd>E</kbd></span>Ride it<i></i></button></li>
+        </ul>
+        <p class="both">Works together with <a href="../drive/">drive bUild</a>: walk up to your car, press <kbd>E</kbd>, get in.</p>
+      </div>
+      <div class="deal-box">
+        <span class="tag">Christmas −50 %</span>
+        <!-- SHOP LINK: the only Gumroad URL on this page -->
+        <a class="buy" href="https://buildyt.gumroad.com/l/walkbuild/walk10" target="_blank" rel="noopener" aria-label="Get walk bUild, €9.99"><span class="pr"><s>€19.99</s><b>€9.99</b></span><i>Get walk bUild</i></a>
+      </div>
+    </div>
   </section>
 </main>
 <script src="../assets/deal.js"></script>
-<script src="walk.js"></script>
+<script src="../assets/ride.js"></script>
 </body>
 </html>

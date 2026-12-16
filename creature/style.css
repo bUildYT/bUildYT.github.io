@@ -83,3 +83,10 @@ header { display: flex; align-items: center; gap: 12px; } .lab { margin: 0 auto;
 @media (max-width: 760px) { .bar, .in .bar { padding: 30px 4px 7px; } .dn { left: 50%; right: auto; bottom: 49px; width: 28px; height: 28px; margin-left: -14px; } .bar .buy, .bar .buy.deal.wait { gap: 8px; } .bar .pr b, .bar .deal.wait .pr s { font-size: 14px; } .bar .deal.got b { font-size: 16px; } .bar .deal.got s { font-size: 12px; } .bar .buy i, .bar .buy.deal.wait i { font-size: 12px; padding: 8px 11px; } .bar .pr { gap: 5px; } .say small { display: none; } .top img.shot { height: calc(100% - 170px); } .top img.shot.full { height: 100%; } }
 @media (max-width: 760px) and (max-height: 680px) { .top img.shot { top: 66px; height: calc(100% - 132px); } .top img.shot.full { top: 0; height: 100%; } .dn { bottom: 44px; } .bar, .in .bar { padding-bottom: 3px; } }
 .top img.shot.full { -webkit-mask-image: linear-gradient(#000 72%, transparent 98%); mask-image: linear-gradient(#000 72%, transparent 98%); } @media (max-width: 1240px) and (min-width: 761px) { .say small { max-width: 22ch; } }
+/* 16.12 five add-ons: game bUild became walk bUild + drive bUild. Desktop 5 side by side, smaller screens 2 + 2 + 1 */
+main { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.say .lg.walk span:first-child { --k: 1.0652; --x: .0591em; } .say .lg.drive span:first-child { --k: 1.0027; --x: .0318em; }
+.end a { color: #f5f5f7; border-bottom: 1px solid rgba(255,255,255,.35); }
+@media (min-width: 1241px) { .say .lg { font-size: clamp(44px, 3.9vw, 74px); } .say { padding: 22px 18px 70px; } }
+@media (max-width: 1240px) { main { grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, minmax(0, 1fr)); } main > .card:last-child { grid-column: 1 / -1; } }
+
